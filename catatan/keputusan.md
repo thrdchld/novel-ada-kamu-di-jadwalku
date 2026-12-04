@@ -1,12 +1,68 @@
 # Buku Keputusan
-TERKUNCI: (keputusan final: premis, akhir, aturan dunia, nasib tokoh)
--
 
-SEMENTARA: (boleh berubah + hal yang menentukannya)
--
+Catatan ini memisahkan keputusan sementara dari keputusan final. Detail yang belum dipastikan tidak boleh diperlakukan sebagai fakta tetap.
 
-DITOLAK: (ide dibuang + alasan)
--
+## TERKUNCI
+(Belum ada keputusan final yang dikunci.)
 
-PERTANYAAN TERBUKA:
--
+## SEMENTARA
+
+### Premis dan tema inti
+- Cerita berpusat pada Hana, perempuan yang mengalami perubahan besar dalam kehidupan keluarga setelah ayahnya meninggal.
+- Hana takut pada kejadian di luar kendalinya. Ia berusaha menyiapkan dan mengatur segala sesuatu agar kehilangan dan kesulitan serupa tidak terulang.
+- Kebiasaannya merencanakan hidup perlahan membuatnya hanya menjalani jadwal dan tanggung jawab, sampai lupa menikmati hidup seperti dahulu.
+- Bima hadir sebagai orang yang, melalui percakapan dan cara menjalani hidup, membuat Hana mempertanyakan mengapa ia selalu merasa harus mengendalikan semuanya.
+- Gagasan cerita bukan bahwa perencanaan itu buruk. Hana perlu belajar bahwa persiapan tidak menjamin semua hasil, bahwa ada hal yang tidak bisa dikendalikan, dan bahwa menerima bantuan bukan berarti gagal.
+- Perubahan Hana harus bertahap dan berasal dari pemahamannya sendiri. Bima bukan penyelamat atau pemberi ceramah yang selalu benar; kekurangan dan batas Bima masih perlu dirancang.
+
+### Latar keluarga Hana
+- Ayah Hana memiliki penyakit jantung yang diketahui sekitar lima tahun sebelum meninggal. Jenis penyakit dan detail medisnya belum ditentukan.
+- Ayah beberapa kali berobat dan sering mengatakan kepada Hana serta istrinya bahwa ia hanya kelelahan dan perlu istirahat. Hana dan ibunya tahu ia berobat, tetapi tidak mengetahui diagnosis sebenarnya.
+- Ayah menyembunyikan atau mengecilkan kondisi penyakitnya. Alasan spesifik ia melakukan hal tersebut masih menjadi pertanyaan terbuka.
+- Setelah mengetahui diagnosis, ayah berusaha menyiapkan keluarga. Salah satu hal konkret yang berhasil ia lakukan adalah melunasi rumah agar istri dan anaknya tidak kehilangan tempat tinggal.
+- Persiapan lain belum cukup ketika ayah meninggal. Ayah tidak dimaksudkan sebagai sosok yang tidak bertanggung jawab, tetapi sebagai orang yang berusaha menyiapkan keluarga dalam waktu dan kondisi yang terbatas.
+- Ayah dan kakak perempuannya (bibi dari pihak ayah) tumbuh sebagai yatim piatu dan memiliki hubungan dekat. Ayah biasa mencurahkan kekhawatirannya kepada sang kakak. Kedekatan ini menjadi dasar mengapa bibi mengetahui penyakit dan usaha ayah menyiapkan keluarga.
+- Ibu Hana tidak mengetahui diagnosis penyakit jantung tersebut. Ia hanya tahu ayah kadang berobat dan sering kelelahan.
+- Setelah ayah meninggal, Hana menyalahkan ayah karena merasa ayah tidak mempersiapkan ibu dan dirinya untuk menghadapi kemungkinan terburuk. Pengalaman itu memperkuat keyakinan Hana bahwa ia tidak bisa bergantung pada orang lain dan harus mengurus semuanya sendiri.
+- Hana merasa bertanggung jawab membuat hidup ibunya lebih nyaman. Namun, ibunya tidak menuntut Hana mengejar kemewahan atau mengorbankan diri.
+- Ibu Hana berjualan nasi uduk pada pagi hari. Penghasilannya cukup untuk kebutuhan sehari-hari, sehingga Hana bukan satu-satunya penopang ekonomi keluarga.
+- Ibu Hana memahami kesedihan dan kemarahan Hana terhadap ayah. Ia biasanya mendengarkan atau menenangkan, bukan memaksa Hana memaafkan ayah.
+- Ibu tetap menganggap ayah orang baik yang sudah berusaha, tetapi tidak memaksakan pandangan itu kepada Hana.
+- Ada restoran yang disukai ibu karena menyimpan kenangan tentang ayah. Hana sesekali mengajak ibunya makan di sana sebagai bentuk perhatian; restoran ini menjadi simbol kasih sayang dan kenangan keluarga.
+- Bibi dari pihak ayah rutin berkunjung dan kerap menceritakan hal-hal baik tentang ayah. Hana biasanya hanya mendengarkan.
+- Pada suatu kesempatan, Hana melontarkan komentar menyakitkan tentang ayah yang dianggapnya tidak mempersiapkan keluarga. Bibi terkejut dan mengatakan bahwa Hana belum cukup mengenal apa yang dialami ayahnya.
+- Bibi tidak berniat menyalahkan Hana. Ia memahami bahwa Hana juga terluka. Ia menyampaikan fakta, bukan memaksa Hana menerima kesimpulan tertentu.
+- Pada pertemuan keluarga saat Lebaran, Hana meminta maaf kepada bibi. Setelah itu bibi menceritakan diagnosis ayah dan usaha ayah melunasi rumah serta menyiapkan keluarga. Pengungkapan ini mengguncang asumsi Hana, tetapi tidak otomatis menghapus luka atau menyelesaikan konfliknya.
+
+### Kehidupan Hana saat ini
+- Hana bekerja sebagai pegawai kantor dan juga mengajar bahasa Inggris.
+- Kerja keras Hana berkaitan dengan keinginan memperbaiki hidup, menabung, memberi kenyamanan kepada ibu, mengembangkan karier, dan mencari rasa aman. Prioritas dominan di antara motivasi-motivasi ini belum ditentukan.
+- Bidang perusahaan, jabatan Hana, struktur tempat kursus, serta mekanisme promosi belum diputuskan. Gagasan bahwa perusahaan mengelola beberapa cabang kursus bahasa Inggris masih berupa kemungkinan.
+- Kemampuan Hana mengajar dapat menjadi bukti bahwa ia memahami layanan pendidikan dan kebutuhan murid. Namun, jika ia dipromosikan untuk memimpin cabang, kemampuan manajemen dan operasional tetap harus menjadi dasar utama penilaian.
+- Perkembangan Nino dapat menjadi salah satu bukti kerja Hana, bukan satu-satunya alasan promosi.
+
+### Rutinitas usaha nasi uduk dan awal kedekatan Hana–Bima
+- Dalam rutinitas normal, Hana hanya membantu ibunya sedikit pada pagi hari, misalnya menyiapkan bahan dan mengantar pesanan. Ibunya biasanya berada di bagian depan untuk melayani pembeli.
+- Ketika ibunya sakit, Hana mengambil alih usaha nasi uduk lebih penuh. Detail penyakit dan lamanya ibu tidak bisa berjualan belum ditentukan.
+- Pada pagi itu, Nino meminta Bima membelikan sarapan. Bima sering melewati tempat jualan nasi uduk tersebut; biasanya ibu Hana yang melayani di depan, sedangkan Hana membantu di belakang atau mengantar pesanan.
+- Karena sekolah Nino dekat, Bima membeli sarapan untuk Nino dan dirinya, mengantar Nino ke sekolah, lalu kembali ke warung untuk makan di tempat.
+- Bima melihat Hana sedang menggantikan ibunya dan menawarkan bantuan. Hana menolak karena merasa sanggup mengurus jualan sendiri.
+- Saat pesanan semakin banyak, beberapa pelanggan meminta pesanan diantar, termasuk pelanggan yang biasanya diantar oleh Hana. Hana tidak bisa sekaligus melayani warung dan mengantar semua pesanan.
+- Bima menawarkan bantuan lagi. Hana akhirnya menerima karena situasi membuatnya tidak mungkin menangani semuanya sendirian.
+- Pembagian tugas yang paling mungkin: Bima membantu mengantar pesanan, sedangkan Hana tetap mengurus warung. Rincian adegan dan interaksi mereka belum ditetapkan.
+- Momen ini menjadi awal interaksi Hana dan Bima di luar hubungan guru dan wali murid, sekaligus memperlihatkan kesulitan Hana menerima bantuan.
+
+## DITOLAK
+(Belum ada ide yang secara eksplisit ditolak.)
+
+## PERTANYAAN TERBUKA
+- Apa alasan ayah menyembunyikan atau mengecilkan diagnosis penyakit jantungnya?
+- Apa jenis penyakit jantung ayah yang paling masuk akal secara medis, dan bagaimana kronologi kondisinya?
+- Apa pekerjaan, jabatan, bidang perusahaan, dan struktur tempat kursus bahasa Inggris tempat Hana bekerja?
+- Apa bentuk promosi yang ditawarkan kepada Hana, dan apa kriteria penilaiannya?
+- Motivasi kerja Hana yang paling dominan: keamanan finansial, ambisi karier, tanggung jawab kepada ibu, atau kebutuhan psikologis untuk mengendalikan keadaan?
+- Apa kekurangan, kebutuhan, dan batas Bima agar ia tidak menjadi tokoh penyelamat yang terlalu sempurna?
+- Apa penyakit ibu Hana dan berapa lama ia perlu berhenti berjualan?
+- Bagaimana pembagian tugas dan percakapan Hana–Bima selama Bima membantu mengantar pesanan?
+- Bagaimana perkembangan Nino dan perannya dalam alur utama tanpa menjadikannya alat promosi yang tidak masuk akal?
+- Detail medis, kronologi, dan sebab-akibat keluarga perlu diperiksa sebelum dikunci.
