@@ -43,7 +43,16 @@ Catatan ini memisahkan keputusan sementara dari keputusan final. Detail yang bel
 - Karena teliti dan terorganisasi, Hana sesekali dipercaya membantu koordinasi, misalnya menyusun jadwal kelas atau membantu koordinasi pengajar. Tugas ini bersifat tambahan, bukan jabatan struktural atau posisi manajemen resmi.
 - Jalur perkembangan karier Hana dapat tumbuh dari pengajar yang dipercaya membantu koordinasi menuju tanggung jawab yang lebih besar. Jika kelak ia ditawari memimpin cabang baru, kemampuan manajemen dan operasional harus menjadi dasar penilaian, bukan hanya keberhasilan mengajar.
 - Perkembangan Nino dapat menjadi salah satu bukti kemampuan Hana memahami kebutuhan murid, bukan satu-satunya alasan promosi.
-- Motivasi kerja Hana yang paling dominan di antara keamanan finansial, ambisi karier, tanggung jawab kepada ibu, dan kebutuhan psikologis untuk mengendalikan keadaan belum ditentukan.
+- Motivasi kerja Hana yang paling dominan adalah memiliki tabungan atau cadangan keuangan sendiri. Jika sesuatu terjadi pada keluarga, ia tidak ingin kembali merasa tidak berdaya seperti setelah ayahnya meninggal. Pengembangan karier tetap penting, tetapi menjadi motivasi sekunder.
+
+### Riwayat bahasa Inggris dan pilihan pendidikan Hana
+- Sejak kecil, ayah adalah orang yang mengenalkan bahasa Inggris kepada Hana. Ayah sendiri menyukai bahasa Inggris dan merupakan lulusan Pendidikan Bahasa Inggris.
+- Ayah pernah bercita-cita menjadi guru PNS, tetapi berulang kali gagal karena lowongan yang tersedia sangat terbatas. Pada akhirnya ia menyerah mengejar posisi tersebut dan menjadi guru honorer sebelum beralih bekerja di sebuah kantor yang menggunakan bahasa Inggris dalam keseharian, meskipun bahasa Inggris bukan pekerjaan utamanya.
+- Menjelang Hana memilih jurusan kuliah, ayah menyarankan agar Hana mempertimbangkan jurusan lain. Ayah menjelaskan pengalaman kegagalannya dan merasa Hana tidak perlu mengambil jurusan Pendidikan Bahasa Inggris jika peluang kariernya dianggap terlalu sempit.
+- Ayah tetap mendukung pilihan Hana, tetapi ketidakantusiasannya terasa oleh Hana. Hana heran karena ayah yang dahulu mengenalkannya pada bahasa Inggris kini justru meragukan pilihan pendidikan itu.
+- Hana tetap teguh memilih Pendidikan Bahasa Inggris. Pilihan tersebut merupakan keputusan Hana sendiri, bukan semata-mata keinginan meneruskan cita-cita ayah.
+- Perbedaan pandangan ini bukan konflik karena ayah membenci bahasa Inggris. Ayah berangkat dari pengalaman pahit dan kekhawatiran praktis, sedangkan Hana ingin menentukan jalannya sendiri.
+- Detail apakah ayah akhirnya benar-benar menerima pilihan Hana sepenuhnya, serta bagaimana pengalaman kuliah dan awal karier Hana, masih dapat dikembangkan.
 
 ### Rutinitas usaha nasi uduk dan awal kedekatan Hana–Bima
 - Dalam rutinitas normal, Hana membantu ibunya pada pagi hari, misalnya menyiapkan bahan dan mengantar pesanan. Ibunya biasanya berada di bagian depan untuk melayani pembeli.
@@ -63,7 +72,6 @@ Catatan ini memisahkan keputusan sementara dari keputusan final. Detail yang bel
 - Apa alasan ayah menyembunyikan atau mengecilkan diagnosis penyakit jantungnya?
 - Apa jenis penyakit jantung ayah yang paling masuk akal secara medis, dan bagaimana kronologi kondisinya?
 - Apa bentuk promosi yang ditawarkan kepada Hana, dan apa kriteria penilaiannya?
-- Motivasi kerja Hana yang paling dominan: keamanan finansial, ambisi karier, tanggung jawab kepada ibu, atau kebutuhan psikologis untuk mengendalikan keadaan?
 - Apa kekurangan, kebutuhan, dan batas Bima agar ia tidak menjadi tokoh penyelamat yang terlalu sempurna?
 - Apa penyakit ibu Hana dan berapa lama ia perlu berhenti berjualan?
 - Bagaimana pembagian tugas dan percakapan Hana–Bima selama Bima membantu mengantar pesanan?
