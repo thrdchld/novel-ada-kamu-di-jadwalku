@@ -34,15 +34,19 @@ Catatan ini memisahkan keputusan sementara dari keputusan final. Detail yang bel
 - Bibi tidak berniat menyalahkan Hana. Ia memahami bahwa Hana juga terluka. Ia menyampaikan fakta, bukan memaksa Hana menerima kesimpulan tertentu.
 - Pada pertemuan keluarga saat Lebaran, Hana meminta maaf kepada bibi. Setelah itu bibi menceritakan diagnosis ayah dan usaha ayah melunasi rumah serta menyiapkan keluarga. Pengungkapan ini mengguncang asumsi Hana, tetapi tidak otomatis menghapus luka atau menyelesaikan konfliknya.
 
-### Kehidupan Hana saat ini
-- Hana bekerja sebagai pegawai kantor dan juga mengajar bahasa Inggris.
-- Kerja keras Hana berkaitan dengan keinginan memperbaiki hidup, menabung, memberi kenyamanan kepada ibu, mengembangkan karier, dan mencari rasa aman. Prioritas dominan di antara motivasi-motivasi ini belum ditentukan.
-- Bidang perusahaan, jabatan Hana, struktur tempat kursus, serta mekanisme promosi belum diputuskan. Gagasan bahwa perusahaan mengelola beberapa cabang kursus bahasa Inggris masih berupa kemungkinan.
-- Kemampuan Hana mengajar dapat menjadi bukti bahwa ia memahami layanan pendidikan dan kebutuhan murid. Namun, jika ia dipromosikan untuk memimpin cabang, kemampuan manajemen dan operasional tetap harus menjadi dasar utama penilaian.
-- Perkembangan Nino dapat menjadi salah satu bukti kerja Hana, bukan satu-satunya alasan promosi.
+### Kehidupan dan pekerjaan Hana saat ini
+- Ibu Hana berjualan nasi uduk pada pagi hari. Dalam rutinitas normal, Hana membantu ibunya dari pagi sampai sekitar siang, tetapi bukan pengelola utama usaha tersebut.
+- Penghasilan usaha nasi uduk terutama digunakan untuk memenuhi kebutuhan hidup sehari-hari.
+- Setelah membantu ibunya, Hana bekerja full-time sebagai English Teacher di lembaga kursus bahasa Inggris berskala menengah yang memiliki beberapa cabang.
+- Jam kerja Hana di tempat kursus berlangsung dari siang hingga malam. Gajinya digunakan untuk tabungan dan kebutuhan lain di luar kebutuhan harian yang ditopang usaha nasi uduk.
+- Tugas utama Hana adalah mengajar bahasa Inggris. Tanggung jawab wajarnya mencakup menyiapkan materi dan rencana pembelajaran, mengajar sesuai tingkat murid, mengevaluasi perkembangan, serta membuat laporan pembelajaran.
+- Karena teliti dan terorganisasi, Hana sesekali dipercaya membantu koordinasi, misalnya menyusun jadwal kelas atau membantu koordinasi pengajar. Tugas ini bersifat tambahan, bukan jabatan struktural atau posisi manajemen resmi.
+- Jalur perkembangan karier Hana dapat tumbuh dari pengajar yang dipercaya membantu koordinasi menuju tanggung jawab yang lebih besar. Jika kelak ia ditawari memimpin cabang baru, kemampuan manajemen dan operasional harus menjadi dasar penilaian, bukan hanya keberhasilan mengajar.
+- Perkembangan Nino dapat menjadi salah satu bukti kemampuan Hana memahami kebutuhan murid, bukan satu-satunya alasan promosi.
+- Motivasi kerja Hana yang paling dominan di antara keamanan finansial, ambisi karier, tanggung jawab kepada ibu, dan kebutuhan psikologis untuk mengendalikan keadaan belum ditentukan.
 
 ### Rutinitas usaha nasi uduk dan awal kedekatan Hana–Bima
-- Dalam rutinitas normal, Hana hanya membantu ibunya sedikit pada pagi hari, misalnya menyiapkan bahan dan mengantar pesanan. Ibunya biasanya berada di bagian depan untuk melayani pembeli.
+- Dalam rutinitas normal, Hana membantu ibunya pada pagi hari, misalnya menyiapkan bahan dan mengantar pesanan. Ibunya biasanya berada di bagian depan untuk melayani pembeli.
 - Ketika ibunya sakit, Hana mengambil alih usaha nasi uduk lebih penuh. Detail penyakit dan lamanya ibu tidak bisa berjualan belum ditentukan.
 - Pada pagi itu, Nino meminta Bima membelikan sarapan. Bima sering melewati tempat jualan nasi uduk tersebut; biasanya ibu Hana yang melayani di depan, sedangkan Hana membantu di belakang atau mengantar pesanan.
 - Karena sekolah Nino dekat, Bima membeli sarapan untuk Nino dan dirinya, mengantar Nino ke sekolah, lalu kembali ke warung untuk makan di tempat.
@@ -58,7 +62,6 @@ Catatan ini memisahkan keputusan sementara dari keputusan final. Detail yang bel
 ## PERTANYAAN TERBUKA
 - Apa alasan ayah menyembunyikan atau mengecilkan diagnosis penyakit jantungnya?
 - Apa jenis penyakit jantung ayah yang paling masuk akal secara medis, dan bagaimana kronologi kondisinya?
-- Apa pekerjaan, jabatan, bidang perusahaan, dan struktur tempat kursus bahasa Inggris tempat Hana bekerja?
 - Apa bentuk promosi yang ditawarkan kepada Hana, dan apa kriteria penilaiannya?
 - Motivasi kerja Hana yang paling dominan: keamanan finansial, ambisi karier, tanggung jawab kepada ibu, atau kebutuhan psikologis untuk mengendalikan keadaan?
 - Apa kekurangan, kebutuhan, dan batas Bima agar ia tidak menjadi tokoh penyelamat yang terlalu sempurna?
